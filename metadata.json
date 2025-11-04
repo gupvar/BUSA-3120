@@ -1,0 +1,5 @@
+{
+  "name": "Critical Path Method Analyzer",
+  "description": "An interactive tool for undergraduate operations management students to visualize and calculate the critical path of a project. Input activities, durations, and dependencies to see a dynamic network diagram, step-by-step calculations (ES, EF, LS, LF, Slack), and the highlighted critical path.",
+  "requestFramePermissions": []
+}
